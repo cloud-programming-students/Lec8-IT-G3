@@ -20,3 +20,12 @@
   background-color: bisque;
 }
 
+#navHeader {
+  text-align: center;
+}
+
+#navHeader a{
+  padding: 0 20;
+  font-size: 20pt;
+  text-decoration: none;
+}
